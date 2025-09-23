@@ -1,0 +1,2 @@
+INSERT INTO store ()
+VALUES("Vivo",50,2000,30),("Oppo",50,2000,30);
